@@ -3,7 +3,9 @@
   <meta name="color-scheme" content="light dark">
   <meta property="og:title" content="{{ title | safe }}">
   <meta property="og:url" content="{{ page.url | htmlBaseUrl(metadata.base) }}" />
+  <meta name="fediverse:creator" content="@death.au@death.id.au">
   <link rel="canonical" href="{{ page.url | htmlBaseUrl(metadata.base) }}" />
+  <link rel="human-json" href="/.well-known/human.json">
   {% if summary %}
   <meta name="description" content="{{ summary | safe }}">
   <meta property="og:description" content="{{ summary | safe }}">
